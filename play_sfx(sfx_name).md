@@ -1,0 +1,1 @@
+`sfx_name` is the name of the sound effect you want to play
