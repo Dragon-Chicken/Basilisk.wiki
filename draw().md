@@ -1,1 +1,1 @@
-# draw
+[draw()](https://github.com/Dragon-Chicken/DragonEngine/wiki/draw(object_name,-x,-y))
