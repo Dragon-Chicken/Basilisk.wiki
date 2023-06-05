@@ -1,0 +1,1 @@
+`mouse_button` is the mouse button to check for
