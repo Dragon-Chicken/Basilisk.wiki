@@ -1,4 +1,4 @@
-This updates at 60 FPS
+Updates at 60 FPS
 
 [play_sfx(sfx_name)](https://github.com/Dragon-Chicken/DragonEngine/wiki/play_sfx(sfx_name))
 
