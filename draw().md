@@ -2,7 +2,7 @@
 
 (Going to be removed) [tile_map(tiles)](https://github.com/Dragon-Chicken/Basilisk/wiki/tile_map(tiles))
 
-[draw_rect(tx, ty, bx, by, colour=(255, 255, 255))]()
+[draw_rect(tx, ty, bx, by, colour=(255, 255, 255))](https://github.com/Dragon-Chicken/Basilisk/wiki/draw_rect(tx,-ty,-bx,-by,-colour=(255,-255,-255)))
 
 [draw_rect_filled(tx, ty, bx, by, colour=(255, 255, 255))]()
 
