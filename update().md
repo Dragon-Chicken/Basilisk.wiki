@@ -4,7 +4,7 @@ This updates every frame at 60 FPS
 
 [key_down(key)](https://github.com/Dragon-Chicken/Basilisk/wiki/key_down(key))
 
-movement
+[movement(x, y, movement_speed)](https://github.com/Dragon-Chicken/Basilisk/wiki/movement(x,-y,-movement_speed))
 
 mouse_clicks
 
