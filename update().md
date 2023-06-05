@@ -8,4 +8,4 @@ This updates every frame at 60 FPS
 
 [mouse_clicks(mouse_button)](https://github.com/Dragon-Chicken/Basilisk/wiki/mouse_clicks(mouse_button))
 
-mouse_pos
+[mouse_pos()](https://github.com/Dragon-Chicken/Basilisk/wiki/mouse_pos())
