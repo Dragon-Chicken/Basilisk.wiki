@@ -1,0 +1,1 @@
+same as [draw_rect(tx, ty, bx, by, colour=(255, 255, 255))](https://github.com/Dragon-Chicken/Basilisk/wiki/draw_rect(tx,-ty,-bx,-by,-colour=(255,-255,-255))) but filled
