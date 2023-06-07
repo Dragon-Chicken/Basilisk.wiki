@@ -5,3 +5,5 @@
 `x2` is point 2 x
 
 `y2` is point 2 y
+
+`colour` is the colour of the line
