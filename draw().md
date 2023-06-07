@@ -1,6 +1,6 @@
 [draw(object_name, x, y)](https://github.com/Dragon-Chicken/DragonEngine/wiki/draw(object_name,-x,-y))
 
-(Going to be removed) [tile_map(tiles)](https://github.com/Dragon-Chicken/Basilisk/wiki/tile_map(tiles))
+[tile_map(tiles)](https://github.com/Dragon-Chicken/Basilisk/wiki/tile_map(tiles)) (Going to be removed)
 
 [draw_rect(tx, ty, bx, by, colour=(255, 255, 255))](https://github.com/Dragon-Chicken/Basilisk/wiki/draw_rect(tx,-ty,-bx,-by,-colour=(255,-255,-255)))
 
