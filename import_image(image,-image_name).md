@@ -1,4 +1,4 @@
-## import_image(image, image_name)
+# import_image(image, image_name)
 
 `image` is the file path to the image you want to load
 
