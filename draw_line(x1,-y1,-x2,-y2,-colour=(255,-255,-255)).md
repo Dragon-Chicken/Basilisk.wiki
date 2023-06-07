@@ -6,4 +6,4 @@
 
 `y2` is point 2 y
 
-`colour` is the colour of the line
+`colour` is the line colour
